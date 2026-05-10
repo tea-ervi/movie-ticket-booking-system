@@ -1,0 +1,59 @@
+[{
+  "_id": {
+    "$oid": "69f8ca66170d7e4c3418ee9d"
+  },
+  "title": "Inception",
+  "release_date": "2010-07-16",
+  "duration": 148,
+  "language": "English",
+  "rating": {
+    "min_age": 12,
+    "description": "Suitable for 12+"
+  },
+  "genres": [
+    "Sci-Fi",
+    "Action",
+    "Adventure"
+  ],
+  "is_active": true,
+  "subtitles": true
+},
+{
+  "_id": {
+    "$oid": "69f8ca66170d7e4c3418ee9e"
+  },
+  "title": "The Matrix",
+  "release_date": "1999-03-31",
+  "duration": 136,
+  "language": "English",
+  "rating": {
+    "min_age": 16,
+    "description": "Restricted"
+  },
+  "genres": [
+    "Sci-Fi",
+    "Action"
+  ],
+  "is_active": true,
+  "subtitles": false
+},
+{
+  "_id": {
+    "$oid": "69f8ca66170d7e4c3418ee9f"
+  },
+  "title": "Joker",
+  "release_date": "2019-10-04",
+  "duration": 122,
+  "language": "English",
+  "rating": {
+    "min_age": 18,
+    "description": "Adults Only"
+  },
+  "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+  ],
+  "is_active": true,
+  "subtitles": true
+}]

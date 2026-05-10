@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "69f8cac6170d7e4c3418eea7"
+  },
+  "start_time": "2026-05-10T18:00:00Z",
+  "format": "IMAX 3D",
+  "price": 2500,
+  "movie_id": {
+    "$oid": "65f1a2b3c4d5e6f7a8b9c0d1"
+  },
+  "hall_name": "IMAX"
+},
+{
+  "_id": {
+    "$oid": "69f8cac6170d7e4c3418eea8"
+  },
+  "start_time": "2026-05-10T21:00:00Z",
+  "format": "2D",
+  "price": 1800,
+  "movie_id": {
+    "$oid": "65f1a2b3c4d5e6f7a8b9c0d2"
+  },
+  "hall_name": "Blue Hall"
+},
+{
+  "_id": {
+    "$oid": "69f8cac6170d7e4c3418eea9"
+  },
+  "start_time": "2026-05-11T15:00:00Z",
+  "format": "2D",
+  "price": 2000,
+  "movie_id": {
+    "$oid": "69f8ca66170d7e4c3418ee9f"
+  },
+  "hall_name": "VIP Lounge"
+}]

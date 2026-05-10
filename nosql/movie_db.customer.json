@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "69f8cad5170d7e4c3418eeac"
+  },
+  "first_name": "Ivan",
+  "last_name": "Ivanov",
+  "email": "ivan@mail.com",
+  "phone": "+77071112233"
+},
+{
+  "_id": {
+    "$oid": "69f8cad5170d7e4c3418eead"
+  },
+  "first_name": "Alice",
+  "last_name": "Smith",
+  "email": "alice@gmail.com",
+  "phone": "+77074445566"
+},
+{
+  "_id": {
+    "$oid": "69f8cad5170d7e4c3418eeae"
+  },
+  "first_name": "Erlan",
+  "last_name": "Saduakas",
+  "email": "erlan@kzt.kz",
+  "phone": "+77077778899"
+}]

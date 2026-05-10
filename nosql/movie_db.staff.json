@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "69f8cb03170d7e4c3418eeb6"
+  },
+  "role": "General Manager",
+  "manager_id": null,
+  "first_name": "John",
+  "last_name": "Brown",
+  "cinema_id": {
+    "$oid": "69f8ca78170d7e4c3418eea2"
+  }
+},
+{
+  "_id": {
+    "$oid": "69f8cb03170d7e4c3418eeb7"
+  },
+  "role": "Admin",
+  "manager_id": {
+    "$oid": "69f8cb03170d7e4c3418eeb6"
+  },
+  "first_name": "Sarah",
+  "last_name": "Due",
+  "cinema_id": {
+    "$oid": "69f8ca78170d7e4c3418eea2"
+  }
+},
+{
+  "_id": {
+    "$oid": "69f8cb03170d7e4c3418eeb8"
+  },
+  "role": "Cashier",
+  "manager_id": {
+    "$oid": "69f8cb03170d7e4c3418eeb7"
+  },
+  "first_name": "Bakyt",
+  "last_name": "Smith",
+  "cinema_id": {
+    "$oid": "69f8ca78170d7e4c3418eea2"
+  }
+}]

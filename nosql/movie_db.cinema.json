@@ -1,0 +1,53 @@
+[{
+  "_id": {
+    "$oid": "69f8ca78170d7e4c3418eea2"
+  },
+  "name": "Star Cinema",
+  "city": "Astana",
+  "location": "Mega Silk Way",
+  "halls": [
+    {
+      "name": "IMAX",
+      "capacity": 100,
+      "seats": [
+        {
+          "row": 1,
+          "number": 1,
+          "type": "Standard"
+        },
+        {
+          "row": 5,
+          "number": 10,
+          "type": "VIP"
+        }
+      ]
+    }
+  ],
+  "phone": "+77015550101"
+},
+{
+  "_id": {
+    "$oid": "69f8ca78170d7e4c3418eea3"
+  },
+  "name": "Moonlight",
+  "city": "Almaty",
+  "location": "Dostyk Plaza",
+  "halls": [
+    {
+      "name": "Blue Hall",
+      "capacity": 50,
+      "seats": []
+    }
+  ],
+  "phone": "+77025550202"
+},
+{
+  "_id": {
+    "$oid": "69f8ca78170d7e4c3418eea4"
+  },
+  "name": "Kinoplex",
+  "city": "Petropavl",
+  "location": "City Mall",
+  "halls": [],
+  "phone": "+77055550303"
+}]

@@ -1,0 +1,76 @@
+[{
+  "_id": {
+    "$oid": "69f8caed170d7e4c3418eeb1"
+  },
+  "customer_id": {
+    "$oid": "69f8cad5170d7e4c3418eeac"
+  },
+  "showtime_id": {
+    "$oid": "69f8cac6170d7e4c3418eea7"
+  },
+  "total_price": 2500,
+  "status": "Confirmed",
+  "payment": {
+    "method": "Card",
+    "status": "Success",
+    "date": "2026-05-10T14:00:00Z"
+  },
+  "tickets": [
+    {
+      "seat_row": 1,
+      "seat_number": 1,
+      "price": 2500
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69f8caed170d7e4c3418eeb2"
+  },
+  "customer_id": {
+    "$oid": "69f8cad5170d7e4c3418eead"
+  },
+  "showtime_id": {
+    "$oid": "69f8cac6170d7e4c3418eea8"
+  },
+  "total_price": 1800,
+  "status": "Pending",
+  "payment": null,
+  "tickets": [
+    {
+      "seat_row": 2,
+      "seat_number": 5,
+      "price": 1800
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69f8caed170d7e4c3418eeb3"
+  },
+  "customer_id": {
+    "$oid": "69f8cad5170d7e4c3418eeae"
+  },
+  "showtime_id": {
+    "$oid": "69f8cac6170d7e4c3418eea7"
+  },
+  "total_price": 5000,
+  "status": "Confirmed",
+  "payment": {
+    "method": "Apple Pay",
+    "status": "Success",
+    "date": "2026-05-10T15:00:00Z"
+  },
+  "tickets": [
+    {
+      "seat_row": 5,
+      "seat_number": 10,
+      "price": 2500
+    },
+    {
+      "seat_row": 5,
+      "seat_number": 11,
+      "price": 2500
+    }
+  ]
+}]
