@@ -139,6 +139,8 @@ CREATE TABLE ticket(
 	CONSTRAINT "ticketBookingFK" FOREIGN KEY(booking_id) REFERENCES booking(booking_id)
 		ON DELETE CASCADE,
 	CONSTRAINT "ticketSeatFK" FOREIGN KEY(seat_id) REFERENCES seat(seat_id),
+	CONSTRAINT "ticketShowtimeFK" FOREIGN KEY(showtime_id) REFERENCES showtime(showtime_id) 
+		ON DELETE CASCADE,
 	CONSTRAINT "ticketUniqueSeatShowtime" UNIQUE(seat_id, showtime_id),
 CONSTRAINT "ticketPriceCheck" CHECK (price >= 0), 
 CONSTRAINT "ticketTypeCheck" CHECK (type IN ('Adult', 'Student', 'Child', 'VIP'))
